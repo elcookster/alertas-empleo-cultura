@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       force_email:
-        description: "Enviar correo aunque no haya ofertas nuevas (útil para probar)"
+        description: "Enviar correo aunque no haya ofertas nuevas"
         required: false
         default: false
         type: boolean
